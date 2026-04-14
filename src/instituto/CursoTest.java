@@ -11,7 +11,7 @@ public class CursoTest {
      */
     public void aniadirAlumno(Persona p) {
         Object listaAlumnos;
-		listaAlumnos.add(p);
+		((Object) listaAlumnos).add(p);
     }
 }
 
